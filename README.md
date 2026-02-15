@@ -4,7 +4,6 @@
 
 Lo primero sera crear una nueva vpc con al menos 2 subredes, una publica y otra privada, despues crearemos un grupo de seguridad para la nueva vpc que contendra por defecto las reglas de salida, mientras que las reglas de entrada añadiremos estas reglas:
 
-*  
 
 # Paso 2 Construir la imagen de docker
 
