@@ -4,6 +4,11 @@
 
 Lo primero sera crear una nueva vpc con al menos 2 subredes, una publica y otra privada, despues crearemos un grupo de seguridad para la nueva vpc que contendra por defecto las reglas de salida, mientras que las reglas de entrada añadiremos estas reglas:
 
+| Ip version | Type       | Protocol | Port Range | Source      |
+|------------|------------|----------|------------|-------------|
+| IPv4       | Custom TCP | TCP      | 8080       | 0.0.0.0/0   |
+| IPv4       | SSH        | TCP      | 22         | 0.0.0.0/0   |
+| IPv4       | All TCP    | TCP      | 0 - 65535  | 10.0.0.0/24 |
 
 # Paso 2 Construir la imagen de docker
 
